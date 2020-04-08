@@ -3,7 +3,7 @@ echo dotfiles >> $HOME/.gitignore
 ```
 cd
 
-git clone --bare git@github.com:runarsf/dotfiles.git "${HOME}/dotfiles"
+git clone --bare git@github.com:zawaken/dotfiles.git "${HOME}/dotfiles"
 
 alias dotfiles='git --git-dir="${HOME}/dotfiles" --work-tree="${HOME}"'
 
