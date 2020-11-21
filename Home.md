@@ -1,4 +1,10 @@
-echo dotfiles >> $HOME/.gitignore
+Basic package setup Arch + bspwm
+
+```
+sudo pacman -Syu alacritty bspwm sxhkd rofi base-devel dunst vim neovim polybar nitrogen ranger tmux vifm picom yay zsh
+```
+
+`echo dotfiles >> $HOME/.gitignore`
 
 ```
 cd
