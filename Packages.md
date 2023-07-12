@@ -28,3 +28,16 @@
 * [st](https://github.com/LukeSmithxyz/st)
 * [qmk](https://github.com/qmk/qmk_firmware)
 * Million dollar keyboard with qmk support
+
+
+# Xmonad install info
+
+Install dependencies from [Xmonad site](https://xmonad.org/INSTALL.html)
+
+```bash
+curl -sSL https://get.haskellstack.org/ | sh
+cd ~/.config/xmonad/xmonad
+stack install
+stack install dbus
+```
+
