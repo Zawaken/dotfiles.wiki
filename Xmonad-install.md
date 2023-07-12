@@ -6,3 +6,5 @@ cd ~/.config/xmonad/xmonad
 stack install
 stack install dbus
 ```
+
+Install dependencies from [Xmonad site](https://xmonad.org/INSTALL.html)
