@@ -41,3 +41,6 @@ stack install
 stack install dbus
 ```
 
+# Alacritty install info
+
+install as listed [https://github.com/alacritty/alacritty/blob/master/INSTALL.md](here.)
